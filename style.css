@@ -1,0 +1,181 @@
+/* this iss Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+    --primary: #951927;     
+    --secondary: #3a7ca5;  
+    --background: #f4f6f8; 
+    --card: #ffffff;
+    --text: #2c2c2c;
+    --muted: #6c757d;
+    --danger: #047ac8;
+    --border: #e0e0e0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* HEADER */
+.main-header {
+    background: var(--primary);
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.main-header h1 {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.main-header p {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-top: 5px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+/* SEARCH BAR */
+#searchInput {
+    width: 100%;
+    padding: 14px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* FORM SECTION */
+.form-section {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    margin-bottom: 35px;
+}
+
+.form-section h2 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* INPUTS */
+.form-section input,
+.form-section textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.form-section textarea {
+    resize: none;
+    height: 90px;
+}
+
+/* BUTTON */
+button {
+    background: var(--primary);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: var(--secondary);
+}
+
+/* WARNING */
+.warning {
+    color: var(--danger);
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+/* EVENT LIST */
+.event-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* EVENT CARD */
+.event-card {
+    background: var(--card);
+    padding: 18px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    transition: 0.2s ease;
+}
+
+.event-card:hover {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.event-card h3 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.event-card p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 6px;
+}
+
+/* DELETE BUTTON */
+.event-card button {
+    background: var(--danger);
+    margin-top: 10px;
+}
+
+.event-card button:hover {
+    background: #a93226;
+}
+
+/* PAST EVENTS */
+.past {
+    background: #f1f1f1;
+    opacity: 0.8;
+}
+
+/* FOOTER */
+footer {
+    background: #d4d6d7;
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .main-header h1 {
+        font-size: 28px;
+    }
+} 
